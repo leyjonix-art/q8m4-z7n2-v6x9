@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "app": "diviia-reels-maker",
-  "version": "1.40.5",
-  "displayVersion": "1.40.5",
-  "downloadUrl": "https://github.com/leyjonix-art/diviia-reels-maker-updates/releases/download/v1.40.5/Diviia_Reels_Maker_1.40.5_Setup.exe",
+  "version": "1.40.6",
+  "displayVersion": "1.40.6",
+  "downloadUrl": "https://github.com/leyjonix-art/diviia-reels-maker-updates/releases/download/v1.40.6/Diviia_Reels_Maker_1.40.6_Setup.exe",
   "notes": [
     "Geri bildirimlerinizle güncelleme ve dışa aktarmayı iyileştirdik.",
     "🔄 Güncelleme döngüsü düzeltildi. Kurulum bitince program yeni sürümle açılıyor ve aynı güncellemeyi tekrar istemiyor.",
@@ -13,6 +13,6 @@
     "⚡ Bazı performans iyileştirmeleri yapıldı.",
     "Geri bildirimlerinizi ve özellik önerilerinizi bekliyoruz. Keyifli kullanımlar! 💜"
   ],
-  "sha256": "0d49a0e6927052d474977511d3843a630a4b6a24afc26bca86951d8815c99f88",
-  "size": 447485952
+  "sha256": "a467df863d09086730b8003e50ebb72c4987475cfcea7538dfce7ffe96f94744",
+  "size": 447669248
 }
